@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Os Kansados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+function abrirFoto(imagem) {
+    let tela = window.open("", "_blank");
+
+    tela.document.write(`
+        <html>
+        <head>
+            <title>Foto - Os Kansados</title>
+            <style>
+                body {
+                    margin: 0;
+                    background: black;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    height: 100vh;
+                }
+
+                img {
+                    max-width: 100%;
+                    max-height: 100vh;
+                    object-fit: contain;
+                }
+            </style>
+        </head>
+        <body>
+            <img src="${imagem}">
+        </body>
+        </html>
+    `);
+}
+</script>
+<body>
+
+    <header>
+        <div class="logo">KANSADOS</div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#treinos">Treinos</a>
+            <a href="#contato">Contato</a>
+            <a href="https://www.instagram.com/os_kansados/" target="_blank">
+             Instagram
+            </a>
+
+        </nav>
+    </header>
+
+<main>
+
+        <div class="hero" id="inicio">
+            <a href="https://wa.me/+5511987903838" class="btn" target="_blank">
+               FAÇA PARTE DO TIME 
+            </a>
+        </div>
+
+                <section id="sobre">
+                <h2>NOSSA HISTÓRIA</h2>
+
+    <p>
+        De uma brincadeira nasceu uma história de união, superação e conquistas.
+    </p>
+
+    <p>
+        Tudo começou há quatro anos, após uma prova esportiva, quando a expressão
+        "estamos kansados" surgiu em meio às conversas e brincadeiras entre os participantes.
+        O que parecia apenas uma descontração acabou se transformando em algo muito maior:
+        nascia Os Kansados.
+    </p>
+
+    <p>
+        Hoje, somos uma comunidade com aproximadamente 210 integrantes, unidos pela paixão
+        pelo esporte, pelo espírito de equipe e pela vontade de superar limites.
+    </p>
+
+    <p>
+        Ao longo dessa trajetória, construímos muito mais do que um grupo esportivo.
+        Criamos amizades, vivemos experiências inesquecíveis e conquistamos resultados
+        expressivos em competições de corrida de rua e OCR (corrida de obstáculos).
+    </p>
+
+    <p>
+        Nossa história também ultrapassou fronteiras! Atletas dos Kansados já conquistaram
+        pódios internacionais na Argentina e no Chile, levando nossa paixão pelo esporte
+        ao cenário do Pan-Americano de OCR.
+    </p>
+
+    <p>
+        Seguimos crescendo, participando de competições, incentivando novos atletas e
+        mostrando que o esporte tem o poder de transformar vidas, fortalecer amizades
+        e aproximar pessoas.
+    </p>
+
+    <h3>Somos Os Kansados!</h3>
+
+    <p>
+        Nascemos de uma brincadeira, crescemos através do esporte e seguimos juntos,
+        sempre em busca de novos desafios e conquistas.
+    </p>
+
+
+   <section class="info">
+
+    <h4><span>NOSSA TRAJETÓRIA EM NÚMEROS</span></h4>
+
+    <div class="info-item">
+        <h4><span> 4 </span>  </h4>
+        <p>ANOS DE HISTÓRIA</p>
+    </div>
+
+    <div class="info-item">
+        <h4><span>210</span></h4>
+        <p>INTEGRANTES</p>
+    </div>
+
+    <div class="info-item">
+        <h4><span>2 PAÍSES</h3></span></h4>
+        <p>2 PÓDIOS INTERNACIONAIS</p>
+    </div>
+
+    </section>
+    
+</section>
+
+<section>
+          
+
+
+        <div class="galeria">
+            <img src="imagens/a12026-12-17 at 07.31.31.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/a2 2026-12-17 at 07.31.37.jpeg"  onclick="abrirFoto(this.src)">
+            <img src="imagens/a42026-12-17 at 07.33.36.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/a32026-12-17 at 07.31.58.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/022026-12-17 at 07.40.28.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/012026-12-17 at 07.40.28.jpeg" onclick="abrirFoto(this.src)">
+
+
+        </div>    
+
+
+    </section>
+
+
+         <section class="fotos">
+        <h2>NOSSA GALERA <span>EM AÇÃO</span></h2>
+        <p>Mais que corrida, uma família!</p>
+
+         <div class="galeria">
+            <img src="imagens/IMG_E6242.JPG" alt="Grupo correndo" onclick="abrirFoto(this.src)">
+            <img src="imagens/32026-12-17 at 06.00.43.jpeg" alt="Treino da galera" onclick="abrirFoto(this.src)">
+            <img src="imagens/IMG_E6244.JPG" alt="Equipe reunida" onclick="abrirFoto(this.src)">
+            <img src="imagens/72026-12-17 at 06.00.44.jpeg" alt="Equipe reunida" onclick="abrirFoto(this.src)">
+
+            <img src="imagens/2026-12-17 at 06.00.43.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/62026-12-17 at 06.00.44.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/42026-12-17 at 06.00.44.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/52026-12-17 at 06.00.44.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/2026-12-17 at 06.00.43.jpeg2.jpeg" onclick="abrirFoto(this.src)">
+
+         </div>
+    </section>
+    
+        <div id="visualizador" onclick="fecharFoto()">
+            <span>&times;</span>
+             <img id="fotoGrande">
+        </div>
+
+<img src="imagens/foto7.jpg" onclick="abrirFoto(this.src)">
+
+        <section id="treinos">
+            <h2>NOSSOS TREINOS</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>TERÇA-FEIRA</h3>
+                    <p>Treino de resistência</p>
+                    <p>19:30 horas</p>
+                </div>
+
+                <div class="card">
+                    <h3>QUINTA-FEIRA</h3>
+                    <p>Treino de velocidade</p>
+                    <p>19:30 horas</p>
+                </div>
+
+           <div class="instagram">
+             <a href="https://www.instagram.com/os_kansados/" target="_blank">
+             <img src="imagens/os_kansados_220x220_transparente.png" alt="Instagram Os Kansados">
+             </a>
+           </div>
+        </section>
+
+       <section id="contato">
+            <h2>VENHA CORRER COM A GENTE!</h2>
+            <p>Faça parte da nossa comunidade.</p>
+            <br>
+            <a href="https://wa.me/+5511987903838" class="btn" target="_blank">
+                ENTRAR EM CONTATO
+            </a>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>© 2026 OS KANSADOS - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

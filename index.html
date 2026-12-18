@@ -7,38 +7,9 @@
     <title>Os Kansados</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<script>
-function abrirFoto(imagem) {
-    let tela = window.open("", "_blank");
 
-    tela.document.write(`
-        <html>
-        <head>
-            <title>Foto - Os Kansados</title>
-            <style>
-                body {
-                    margin: 0;
-                    background: black;
-                    display: flex;
-                    justify-content: center;
-                    align-items: center;
-                    height: 100vh;
-                }
 
-                img {
-                    max-width: 100%;
-                    max-height: 100vh;
-                    object-fit: contain;
-                }
-            </style>
-        </head>
-        <body>
-            <img src="${imagem}">
-        </body>
-        </html>
-    `);
-}
-</script>
+
 <body>
 
     <header>
@@ -124,13 +95,15 @@ function abrirFoto(imagem) {
     </div>
 
     <div class="info-item">
-        <h4><span>2 PAÍSES</h3></span></h4>
+        <h4><span>2 PAÍSES</span></h4>
         <p>2 PÓDIOS INTERNACIONAIS</p>
     </div>
 
     </section>
     
 </section>
+
+<!--==========================galeria===================-->  
 
 <section>
           
@@ -169,11 +142,10 @@ function abrirFoto(imagem) {
 
          </div>
     </section>
+
+    <!--==========================galeria===================-->  
     
-        <div id="visualizador" onclick="fecharFoto()">
-            <span>&times;</span>
-             <img id="fotoGrande">
-        </div>
+       
 
 <img src="imagens/foto7.jpg" onclick="abrirFoto(this.src)">
 
@@ -212,10 +184,46 @@ function abrirFoto(imagem) {
 
 
     </main>
-
-    <footer>
+ <!--==========================rodape===================-->  
+    <footer> 
         <p>© 2026 OS KANSADOS - Todos os direitos reservados.</p>
     </footer>
+    <!--==========================rodape===================-->  
+
+<!--========================== VISUALIZADOR DE FOTOS ===================-->
+
+<div class="lightbox" id="lightbox" onclick="fecharFoto()">
+
+    <span class="fechar">&times;</span>
+
+    <img id="imagemAmpliada" alt="Foto ampliada" onclick="event.stopPropagation()">
+
+</div>
+
+
+<!--========================== JAVASCRIPT ===================-->
+
+<script>
+
+function abrirFoto(imagem) {
+    document.getElementById("lightbox").style.display = "flex";
+    document.getElementById("imagemAmpliada").src = imagem;
+}
+
+function fecharFoto() {
+    document.getElementById("lightbox").style.display = "none";
+}
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        fecharFoto();
+    }
+});
+
+</script>
+
+<!--========================== FIM JAVASCRIPT ===================-->
+
 
 </body>
 </html>

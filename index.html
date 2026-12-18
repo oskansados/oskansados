@@ -1,271 +1,221 @@
-*
-         {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        body {
-            background-color: #f99945;
-            color: white;
-        }
+    <title>Os Kansados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+function abrirFoto(imagem) {
+    let tela = window.open("", "_blank");
 
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 8%;
-            background: #0e0e0e;
-        }
+    tela.document.write(`
+        <html>
+        <head>
+            <title>Foto - Os Kansados</title>
+            <style>
+                body {
+                    margin: 0;
+                    background: black;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    height: 100vh;
+                }
 
-        .logo {
-            font-size: 28px;
-            font-weight: bold;
-            color: #ffffff;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
-            color: #ffffff;
-        }
-
-       .hero {
-    height: 110vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 0;
-
-    background-image: url('./imagens/IMG_6240.PNG');
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
+                img {
+                    max-width: 100%;
+                    max-height: 100vh;
+                    object-fit: contain;
+                }
+            </style>
+        </head>
+        <body>
+            <img src="${imagem}">
+        </body>
+        </html>
+    `);
 }
- 
+</script>
+<body>
 
-        .hero h1 {
-            font-size: 65px;
-            font-weight: 900;
-            margin-bottom: 20px;
-        }
+    <header>
+        <div class="logo">KANSADOS</div>
 
-        .hero h1 span {
-            color: #ff5e00;
-        }
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#treinos">Treinos</a>
+            <a href="#contato">Contato</a>
+            <a href="https://www.instagram.com/os_kansados/" target="_blank">
+             Instagram
+            </a>
 
-        .hero p {
-            font-size: 20px;
-            margin-bottom: 30px;
-        }
+        </nav>
+    </header>
 
-        .btn {
-            background: #000000;
-            color: white;
-            padding: 15px 35px;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 5px;
-            transition: 0.3s;
-        }
+<main>
 
-        .btn:hover {
-            background: white;
-            color: #ff5e00;
-            transform: scale(1.05);
-        }
+        <div class="hero" id="inicio">
+            <a href="https://wa.me/+5511987903838" class="btn" target="_blank">
+               FAÇA PARTE DO TIME 
+            </a>
+        </div>
 
-        section {
-            padding: 80px 8%;
-            text-align: center;
-        }
+                <section id="sobre">
+                <h2>NOSSA HISTÓRIA</h2>
 
-        section h2 {
-            font-size: 35px;
-            margin-top: 25px;
-            margin-bottom: 25px;
-            color: #ffffff;
-            border-radius: 10px;
-        }
+    <p>
+        De uma brincadeira nasceu uma história de união, superação e conquistas.
+    </p>
 
-        section h3 {
-            font-size: 35px;
-            margin-top: 25px;
-            margin-bottom: 25px;
-            color: #ffffff;
-            border-radius: 10px;
-            
-        }
+    <p>
+        Tudo começou há quatro anos, após uma prova esportiva, quando a expressão
+        "estamos kansados" surgiu em meio às conversas e brincadeiras entre os participantes.
+        O que parecia apenas uma descontração acabou se transformando em algo muito maior:
+        nascia Os Kansados.
+    </p>
 
-        .info h4 span { 
-            color: #ff6b00;
-        }
-        .info h4 span { 
-            color: #ff6b00;
-        }
-            
-         
-        
-        .fotos {
-    background: #111;
-    padding: 80px 10%;
-    text-align: center;
-}
+    <p>
+        Hoje, somos uma comunidade com aproximadamente 210 integrantes, unidos pela paixão
+        pelo esporte, pelo espírito de equipe e pela vontade de superar limites.
+    </p>
 
-.fotos h2 {
-    color: white;
-    font-size: 36px;
-    margin-bottom: 10px;
-}
+    <p>
+        Ao longo dessa trajetória, construímos muito mais do que um grupo esportivo.
+        Criamos amizades, vivemos experiências inesquecíveis e conquistamos resultados
+        expressivos em competições de corrida de rua e OCR (corrida de obstáculos).
+    </p>
 
-.fotos h2 span {
-    color: #ff6b00;
-}
+    <p>
+        Nossa história também ultrapassou fronteiras! Atletas dos Kansados já conquistaram
+        pódios internacionais na Argentina e no Chile, levando nossa paixão pelo esporte
+        ao cenário do Pan-Americano de OCR.
+    </p>
 
-.fotos p {
-    color: #aaa;
-    margin-bottom: 35px;
-}
+    <p>
+        Seguimos crescendo, participando de competições, incentivando novos atletas e
+        mostrando que o esporte tem o poder de transformar vidas, fortalecer amizades
+        e aproximar pessoas.
+    </p>
+
+    <h3>Somos Os Kansados!</h3>
+
+    <p>
+        Nascemos de uma brincadeira, crescemos através do esporte e seguimos juntos,
+        sempre em busca de novos desafios e conquistas.
+    </p>
 
 
-.galeria {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    max-width: 1200px;
-    margin:auto
-}
+   <section class="info">
 
-.galeria img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    display: block;
-    border-radius: 12px;
-}
+    <h4><span>NOSSA TRAJETÓRIA EM NÚMEROS</span></h4>
 
-.galeria img:hover {
-    transform: scale(1.04);
-}
-        
-        .info {
-    width: 100%;
-    padding: 50px 20px;
-    text-align: center;
-    background-color: #222;
-    border-radius: 20px;
-    margin-top: 35px;
-}
+    <div class="info-item">
+        <h4><span> 4 </span>  </h4>
+        <p>ANOS DE HISTÓRIA</p>
+    </div>
 
-.info h4 {
-    font-size: 30px;
-    color: white;
-    margin-bottom: 40px;
+    <div class="info-item">
+        <h4><span>210</span></h4>
+        <p>INTEGRANTES</p>
+    </div>
+
+    <div class="info-item">
+        <h4><span>2 PAÍSES</h3></span></h4>
+        <p>2 PÓDIOS INTERNACIONAIS</p>
+    </div>
+
+    </section>
     
-}
+</section>
 
-.info-item {
-    display: inline-block;
-    width: 30%;
-    padding: 20px;
-    vertical-align: top;
-}
-
-.info-item h3 {
-    font-size: 28px;
-    color: white;
-}
-
-.info-item p {
-    font-size: 18px;
-    color: white;
-}
+<section>
+          
 
 
+        <div class="galeria">
+            <img src="imagens/a12026-12-17 at 07.31.31.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/a2 2026-12-17 at 07.31.37.jpeg"  onclick="abrirFoto(this.src)">
+            <img src="imagens/a42026-12-17 at 07.33.36.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/a32026-12-17 at 07.31.58.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/022026-12-17 at 07.40.28.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/012026-12-17 at 07.40.28.jpeg" onclick="abrirFoto(this.src)">
 
 
-        .cards {
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            flex-wrap: wrap;
-            margin-top: 40px;
-        }
-
-        .card {
-            background: #181818;
-            padding: 35px;
-            width: 280px;
-            border-radius: 10px;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-10px);
-            border-bottom: 3px solid #ffffff;
-        }
-      
-        .instagram img {
-            
-             width: 220px;
-             height: 220px;
-             border-radius: 55px;
-             object-fit: cover;
-             border: none;
-             outline: none;
-            box-shadow: none;
-}
-
-       
-        
-
-        .card h3 {
-            margin-bottom: 15px;
-            color: #ffffff;
-        }
+        </div>    
 
 
-        footer {
-            background: #111;
-            padding: 30px;
-            text-align: center;
-            color: #aaa;
-        }
+    </section>
 
-      @media (max-width: 768px) {
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
 
-    nav a {
-        margin: 0%;
-    }
+         <section class="fotos">
+        <h2>NOSSA GALERA <span>EM AÇÃO</span></h2>
+        <p>Mais que corrida, uma família!</p>
 
-    .hero h1 {
-        font-size: 40px;
-    }
+         <div class="galeria">
+            <img src="imagens/IMG_E6242.JPG" alt="Grupo correndo" onclick="abrirFoto(this.src)">
+            <img src="imagens/32026-12-17 at 06.00.43.jpeg" alt="Treino da galera" onclick="abrirFoto(this.src)">
+            <img src="imagens/IMG_E6244.JPG" alt="Equipe reunida" onclick="abrirFoto(this.src)">
+            <img src="imagens/72026-12-17 at 06.00.44.jpeg" alt="Equipe reunida" onclick="abrirFoto(this.src)">
 
-    /* FOTOS NO CELULAR */
-    .galeria {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 8px;
-    }
+            <img src="imagens/2026-12-17 at 06.00.43.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/62026-12-17 at 06.00.44.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/42026-12-17 at 06.00.44.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/52026-12-17 at 06.00.44.jpeg" onclick="abrirFoto(this.src)">
+            <img src="imagens/2026-12-17 at 06.00.43.jpeg2.jpeg" onclick="abrirFoto(this.src)">
 
-    .galeria img {
-        width: 100%;
-        height: 160px;
-        object-fit: cover;
-        object-position: center;
-    }
-}
-        }
+         </div>
+    </section>
     
+        <div id="visualizador" onclick="fecharFoto()">
+            <span>&times;</span>
+             <img id="fotoGrande">
+        </div>
+
+<img src="imagens/foto7.jpg" onclick="abrirFoto(this.src)">
+
+        <section id="treinos">
+            <h2>NOSSOS TREINOS</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>TERÇA-FEIRA</h3>
+                    <p>Treino de resistência</p>
+                    <p>19:30 horas</p>
+                </div>
+
+                <div class="card">
+                    <h3>QUINTA-FEIRA</h3>
+                    <p>Treino de velocidade</p>
+                    <p>19:30 horas</p>
+                </div>
+
+           <div class="instagram">
+             <a href="https://www.instagram.com/os_kansados/" target="_blank">
+             <img src="imagens/os_kansados_220x220_transparente.png" alt="Instagram Os Kansados">
+             </a>
+           </div>
+        </section>
+
+       <section id="contato">
+            <h2>VENHA CORRER COM A GENTE!</h2>
+            <p>Faça parte da nossa comunidade.</p>
+            <br>
+            <a href="https://wa.me/+5511987903838" class="btn" target="_blank">
+                ENTRAR EM CONTATO
+            </a>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>© 2026 OS KANSADOS - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
